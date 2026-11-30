@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网页版简历模板 · 三款风格</title>
+<style>
+  :root { --ink:#1a2744; --sub:#4a5773; --muted:#7c88a3; --accent:#2563eb; --line:#e4e9f2; --bg:#f4f6fb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:1120px; margin:0 auto; padding:56px 24px 72px; }
+  .head { text-align:center; margin-bottom:44px; }
+  .head .kicker { font-size:13px; color:var(--accent); letter-spacing:3px; font-weight:600; }
+  .head h1 { font-size:32px; font-weight:600; margin:8px 0 12px; }
+  .head p { font-size:14px; color:var(--sub); max-width:620px; margin:0 auto; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .card { background:#fff; border-radius:14px; overflow:hidden; border:1px solid var(--line); transition:transform .2s ease, box-shadow .2s ease; }
+  .card:hover { transform:translateY(-4px); box-shadow:0 12px 32px rgba(26,39,68,.12); }
+  .preview { height:300px; overflow:hidden; border-bottom:1px solid var(--line); position:relative; }
+  .preview iframe { width:900px; height:1200px; border:0; transform:scale(.32); transform-origin:top left; pointer-events:none; position:absolute; top:0; left:0; }
+  .card-body { padding:20px 22px 24px; }
+  .card-tag { display:inline-block; font-size:11px; padding:3px 9px; border-radius:20px; background:var(--accent-soft,#eaf1ff); color:var(--accent); font-weight:500; margin-bottom:10px; }
+  .card h2 { font-size:17px; font-weight:600; margin-bottom:6px; }
+  .card p { font-size:13px; color:var(--sub); min-height:44px; }
+  .card a { display:block; text-align:center; margin-top:16px; padding:10px; border-radius:8px; background:var(--ink); color:#fff; text-decoration:none; font-size:13px; font-weight:500; }
+  .card:nth-child(2) .card-tag { background:#fbeee8; color:#c85a3c; }
+  .card:nth-child(2) a { background:#c85a3c; }
+  .card:nth-child(3) .card-tag { background:#eee; color:#333; }
+  .card:nth-child(3) a { background:#111; }
+  .note { margin-top:40px; background:#fff; border:1px solid var(--line); border-radius:14px; padding:26px 30px; }
+  .note h3 { font-size:16px; font-weight:600; margin-bottom:14px; }
+  .note ul { padding-left:20px; }
+  .note li { font-size:14px; color:var(--sub); margin-bottom:8px; }
+  .note code { background:var(--bg); padding:2px 6px; border-radius:4px; font-size:12px; font-family:ui-monospace,SFMono-Regular,Consolas,monospace; color:var(--accent); }
+  @media (max-width:860px) { .grid { grid-template-columns:1fr; } .preview { height:340px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="kicker">RESUME TEMPLATE PACK</div>
+    <h1>网页版简历 · 三款风格</h1>
+    <p>纯 HTML 制作，零依赖、可打印成 PDF、手机端自适应。点击卡片查看完整效果，可直接使用或按需修改。</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="preview"><iframe src="resume-template.html" title="深蓝专业版预览"></iframe></div>
+      <div class="card-body">
+        <span class="card-tag">深蓝专业版</span>
+        <h2>沉稳 · 求职首选</h2>
+        <p>深色头部 + 左右分栏，重点数据加粗突出，适合投递技术类岗位。</p>
+        <a href="resume-template.html" target="_blank">查看完整效果 →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="preview"><iframe src="resume-warm.html" title="暖色卡片版预览"></iframe></div>
+      <div class="card-body">
+        <span class="card-tag">暖色卡片版</span>
+        <h2>亲和 · 清新柔和</h2>
+        <p>暖色卡片式项目展示，圆角与描边标签，适合设计、运营类岗位。</p>
+        <a href="resume-warm.html" target="_blank">查看完整效果 →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="preview"><iframe src="resume-minimal.html" title="极简黑白版预览"></iframe></div>
+      <div class="card-body">
+        <span class="card-tag">极简黑白版</span>
+        <h2>克制 · 编辑感强</h2>
+        <p>衬线标题 + 时间轴布局，大量留白，适合追求质感与个性表达。</p>
+        <a href="resume-minimal.html" target="_blank">查看完整效果 →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="note">
+    <h3>怎么改造成你自己的</h3>
+    <ul>
+      <li>用记事本或 VS Code 打开 <code>.html</code> 文件，搜索替换姓名、联系方式、学校、项目内容即可</li>
+      <li>顶部 <code>:root</code> 里的颜色变量控制整套配色，改几个色值就能再衍生新风格</li>
+      <li>每份文件底部都有"打印 / 存为 PDF"按钮，客户要 PDF 版本一键导出</li>
+      <li>部署到 GitHub Pages 或 Vercel（免费），拿到链接就能发给客户看效果</li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>

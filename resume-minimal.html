@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>林晓宇 · 个人简历 · 极简黑白版</title>
+<style>
+  :root {
+    --ink: #111111;
+    --ink-soft: #444444;
+    --muted: #888888;
+    --line: #dddddd;
+    --paper: #ffffff;
+    --bg: #efefef;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+    background: var(--bg); color: var(--ink); line-height: 1.75;
+    -webkit-font-smoothing: antialiased; padding: 32px 16px;
+  }
+  .page { max-width: 860px; margin: 0 auto; background: var(--paper); padding: 56px 64px 60px; box-shadow: 0 10px 36px rgba(0,0,0,0.07); }
+  .hero { border-bottom: 3px solid var(--ink); padding-bottom: 22px; margin-bottom: 30px; }
+  .hero h1 { font-family: Georgia, "Songti SC", serif; font-size: 38px; font-weight: 500; letter-spacing: 6px; }
+  .hero .role { font-size: 14px; color: var(--ink-soft); margin-top: 6px; letter-spacing: 1px; }
+  .contacts { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 16px; font-size: 12px; color: var(--muted); }
+  .contacts b { color: var(--ink); font-weight: 500; }
+  .sec { margin-bottom: 32px; }
+  .sec:last-child { margin-bottom: 0; }
+  .sec-title { font-family: Georgia, "Songti SC", serif; font-size: 15px; font-weight: 500; letter-spacing: 4px; padding-bottom: 6px; border-bottom: 1px solid var(--line); margin-bottom: 16px; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+  .kv { font-size: 13px; margin-bottom: 9px; }
+  .kv-label { color: var(--muted); font-size: 11px; letter-spacing: 1px; display: block; text-transform: uppercase; }
+  .honors li { list-style: none; font-size: 13px; color: var(--ink-soft); margin-bottom: 6px; padding-left: 14px; position: relative; }
+  .honors li::before { content: ""; position: absolute; left: 0; top: 9px; width: 5px; height: 1px; background: var(--ink); }
+  .skills { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-size: 12px; padding: 3px 9px; border: 1px solid var(--line); border-radius: 2px; color: var(--ink-soft); }
+  .intro { font-size: 14px; color: var(--ink-soft); }
+  .proj { display: grid; grid-template-columns: 132px 1fr; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .proj:last-child { border-bottom: none; }
+  .proj-meta { font-size: 12px; color: var(--muted); padding-top: 3px; }
+  .proj-meta .role { display: block; color: var(--ink); font-weight: 500; margin-top: 4px; }
+  .proj-name { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+  .proj ul { list-style: none; }
+  .proj li { font-size: 13px; color: var(--ink-soft); margin-bottom: 5px; padding-left: 14px; position: relative; }
+  .proj li::before { content: "-"; position: absolute; left: 0; color: var(--muted); }
+  .proj li b { color: var(--ink); font-weight: 600; }
+  .stack { font-size: 11px; color: var(--muted); margin-top: 9px; letter-spacing: 0.5px; }
+  .btn-row { display: flex; gap: 12px; justify-content: center; margin-top: 36px; }
+  .btn { font-size: 13px; padding: 9px 20px; border-radius: 2px; border: 1px solid var(--ink); cursor: pointer; background: var(--ink); color: #fff; font-family: inherit; }
+  .btn.ghost { background: transparent; color: var(--ink); }
+  @media (max-width: 720px) {
+    body { padding: 0; }
+    .page { padding: 36px 24px; box-shadow: none; }
+    .hero h1 { font-size: 30px; }
+    .two-col { grid-template-columns: 1fr; gap: 0; }
+    .proj { grid-template-columns: 1fr; gap: 6px; }
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .page { box-shadow: none; }
+    .btn-row { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <h1>林晓宇</h1>
+    <div class="role">计算机科学与技术 · 本科在读 · 求职前端开发实习</div>
+    <div class="contacts">
+      <span>电话 <b>138-0000-1234</b></span>
+      <span>邮箱 <b>linxiaoyu@example.com</b></span>
+      <span>GitHub <b>github.com/linxiaoyu</b></span>
+      <span>杭州</span>
+    </div>
+  </header>
+
+  <section class="sec">
+    <div class="sec-title">个人简介</div>
+    <p class="intro">热爱 Web 技术，具备扎实的计算机基础与良好的工程习惯。参与过多个校内外项目，擅长将设计稿高质量还原为可交互页面，乐于学习、善于沟通协作。</p>
+  </section>
+
+  <section class="sec">
+    <div class="sec-title">教育与荣誉</div>
+    <div class="two-col">
+      <div>
+        <div class="kv"><span class="kv-label">学校 / 专业</span>浙江大学 · 计算机科学与技术 · 本科 · 2023.09 — 2027.06</div>
+        <div class="kv"><span class="kv-label">学业成绩</span>GPA 3.8 / 4.0 · 专业排名前 10%</div>
+        <div class="kv"><span class="kv-label">主修课程</span>数据结构、算法设计、操作系统、计算机网络、数据库系统、软件工程</div>
+      </div>
+      <div>
+        <div class="kv"><span class="kv-label">荣誉奖项</span></div>
+        <ul class="honors">
+          <li>国家奖学金（2024）</li>
+          <li>校级一等奖学金（两次）</li>
+          <li>优秀学生干部</li>
+        </ul>
+        <div class="kv" style="margin-top:14px"><span class="kv-label">语言 / 其他</span>英语 CET-6 · 团队协作 · 项目管理 · 技术写作</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-title">项目经历</div>
+
+    <article class="proj">
+      <div class="proj-meta">2025.03 — 2025.06<span class="role">前端负责人 · 4 人团队</span></div>
+      <div>
+        <div class="proj-name">校园二手交易平台</div>
+        <ul>
+          <li>基于 Next.js 搭建前端架构，实现商品发布、搜索筛选、即时聊天等核心功能</li>
+          <li>通过图片懒加载与代码分割，<b>首屏加载时间降低 40%</b></li>
+          <li>上线后累计注册用户 <b>3000+</b>，获校级创新创业大赛二等奖</li>
+        </ul>
+        <div class="stack">Next.js / TypeScript / Tailwind CSS / WebSocket</div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="proj-meta">2024.10 — 2024.12<span class="role">独立开发</span></div>
+      <div>
+        <div class="proj-name">课程表智能助手（微信小程序）</div>
+        <ul>
+          <li>对接教务系统自动导入课表，支持上课提醒与空教室查询</li>
+          <li>设计简洁的周视图交互，<b>日活用户稳定在 500 左右</b></li>
+        </ul>
+        <div class="stack">微信小程序 / Node.js / MySQL</div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="proj-meta">2024.05 — 2024.06<span class="role">核心开发</span></div>
+      <div>
+        <div class="proj-name">数据可视化课程设计 · 城市空气质量看板</div>
+        <ul><li>使用 ECharts 实现多维度图表联动，<b>课程设计评分全班第一</b></li></ul>
+        <div class="stack">Vue 3 / ECharts / Python</div>
+      </div>
+    </article>
+  </section>
+
+  <section class="sec">
+    <div class="sec-title">技能</div>
+    <div class="skills">
+      <span class="tag">HTML / CSS</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span>
+      <span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Vue 3</span>
+      <span class="tag">Tailwind CSS</span><span class="tag">Node.js</span><span class="tag">Python</span>
+      <span class="tag">MySQL</span><span class="tag">Git</span><span class="tag">Linux</span><span class="tag">Figma</span>
+    </div>
+  </section>
+
+  <div class="btn-row">
+    <button class="btn" onclick="window.print()">打印 / 存为 PDF</button>
+    <button class="btn ghost" onclick="alert('部署到 GitHub Pages 或 Vercel，即可得到分享链接')">如何发布？</button>
+  </div>
+</div>
+</body>
+</html>
